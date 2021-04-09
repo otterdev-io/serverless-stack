@@ -74,7 +74,7 @@ api.addRoutes(this, {
 
 You can extend the minimal config, to set some function props and have them apply to all the routes.
 
-```js
+```js {2-5}
 new Api(this, "Api", {
   defaultFunctionProps: {
     timeout: 20,
@@ -599,9 +599,11 @@ Or the [ApiCustomDomainProps](#apicustomdomainprops).
 
 ### httpApi?
 
-_Type_ : [`cdk.aws-apigatewayv2.HttpApi`](https://docs.aws.amazon.com/cdk/api/latest/docs/@aws-cdk_aws-apigatewayv2.HttpApi.html), _defaults to_ `undefined`
+_Type_ : `cdk.aws-apigatewayv2.HttpApiProps | cdk.aws-apigatewayv2.HttpApi`
 
-Optionally, pass in an instance of the CDK `HttpApi`. This will override the default settings this construct uses to create the CDK `HttpApi` internally.
+Pass in a [`cdk.aws-apigatewayv2.HttpApi`](https://docs.aws.amazon.com/cdk/api/latest/docs/@aws-cdk_aws-apigatewayv2.HttpApi.html) value to override the default settings this construct uses to create the CDK `HttpApi` internally.
+
+Or, pass in an instance of the CDK [`cdk.aws-apigatewayv2.HttpApi`](https://docs.aws.amazon.com/cdk/api/latest/docs/@aws-cdk_aws-apigatewayv2.HttpApi.html). SST will use the provided CDK `HttpApi` instead of creating one internally.
 
 ### defaultFunctionProps?
 
