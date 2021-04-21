@@ -1,6 +1,5 @@
 {
-  "type": "@serverless-stack/resources",
-  "name": "cdknotes",
+  "name": "cdk-command",
   "stage": "prod",
   "region": "us-west-1"
 }
