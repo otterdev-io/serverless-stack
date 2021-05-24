@@ -1,5 +1,4 @@
 import * as sst from "@serverless-stack/resources";
-import * as lambda from "@aws-cdk/aws-lambda";
 
 export class MainStack extends sst.Stack {
   constructor(scope: sst.App, id: string, props?: sst.StackProps) {
