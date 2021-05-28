@@ -18,7 +18,7 @@ export class MainStack extends sst.Stack {
       },
       stream: true,
       consumers: {
-        consumerA: "src/lambda.main"
+        consumerA: "src/lambda.main",
       },
     });
 
