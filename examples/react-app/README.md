@@ -1,6 +1,6 @@
 # How to create a React.js app
 
-An example serverless React.js app created with SST.
+An example full-stack serverless React.js app created with SST.
 
 ## Getting Started
 
